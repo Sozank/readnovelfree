@@ -23,9 +23,9 @@
 
 <canvas id="pdf-canvas"></canvas>
 
-<script src="pdfjs/pdf.js"></script>
+<script src="pdfjs/pdf.mjs"></script>
 <script>
-pdfjsLib.GlobalWorkerOptions.workerSrc = 'pdfjs/pdf.worker.js';
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'pdfjs/pdf.worker.mjs';
 
 const urlParams = new URLSearchParams(window.location.search);
 const pdfUrl = urlParams.get('url');
@@ -95,3 +95,4 @@ pdfjsLib.getDocument(pdfUrl).promise.then(function (pdfDoc_) {
 </script>
 </body>
 </html>
+
